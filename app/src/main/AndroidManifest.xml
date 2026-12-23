@@ -31,6 +31,11 @@
     <!-- 메모리 정리 (안드로이드 13 이하에서만 동작) -->
     <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
 
+    <!-- 보안 점검: 아이콘을 숨긴 앱까지 모든 설치 앱을 확인하기 위해 -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
     <!-- 설치된 앱 목록(홈 화면에 아이콘이 있는 앱)을 보기 위한 선언 -->
     <queries>
         <!-- 삼성 디바이스 케어 메모리 화면을 찾기 위해 -->
